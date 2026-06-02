@@ -580,7 +580,7 @@ color: #777;
     }
 }
 .footer-container{
-    background-color: var(--background-color);
+    background-color: var(--background-colour);
     margin: 0 auto;
     padding: 0 2rem;
     display: flex;
@@ -646,7 +646,7 @@ color: #777;
 .footer-grid-heading{
     font-size: 1.05rem;
     font-weight: bold;
-    color: var(--text-color);
+    color: var(--text-colour);
 }
 
 ul{
